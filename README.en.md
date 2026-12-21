@@ -8,7 +8,7 @@
 
 ![Library & Playback](docs/demo1.gif)
 
-### Demo 2 - Video Management
+### Demo 2 - Video Management (Change Covers, Move Files & Search)
 
 ![Video Management](docs/demo2.gif)
 
