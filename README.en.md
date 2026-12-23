@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) | [English](README.en.md)
 
+Turns a local video folder into a searchable library with covers and built-in file management.
+
 ## Demo
 
 ### Demo 1 - Library & Playback
