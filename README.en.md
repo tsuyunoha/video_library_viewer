@@ -16,7 +16,7 @@ Turns a local video folder into a searchable library with covers and built-in fi
 
 ## Full Demo
 
-[Watch the full demo on YouTube](https://www.youtube.com/watch?v=yETrp8010K4)
+[Watch the full demo on YouTube](https://www.youtube.com/watch?v=a9geKzK6Bb4)
 
 ## Requirements
 
