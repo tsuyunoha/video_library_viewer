@@ -16,7 +16,7 @@
 
 ## 完整操作影片
 
-[前往 YouTube 觀看完整操作](https://www.youtube.com/watch?v=wW7-cx226JA)
+[前往 YouTube 觀看完整操作](https://www.youtube.com/watch?v=yETrp8010K4)
 
 ## 系統需求
 
